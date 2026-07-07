@@ -1,0 +1,2461 @@
+{
+  "dataConfigs": [],
+  "currentTopicId": "060fd392-3929-4f69-bcdc-3210ea96fb3c",
+  "topics": [
+    {
+      "id": "060fd392-3929-4f69-bcdc-3210ea96fb3c",
+      "name": "默认专题",
+      "canvas": {
+        "id": "60226722-364f-4197-a5bc-d4edd1b66bcb",
+        "name": "E1-4F 工位数据报表",
+        "scale": 2.5000000000000013,
+        "width": 1920,
+        "height": 1080,
+        "backgroundColor": "#EEF4FA"
+      },
+      "components": [
+        {
+          "id": "10b0c311-e3a1-4369-8d57-1efa703aa31e",
+          "icon": {
+            "name": "Ticket",
+            "__name": "ticket"
+          },
+          "name": "底图",
+          "type": "container",
+          "props": {
+            "border": "0px solid transparent",
+            "opacity": 1,
+            "visible": true,
+            "blurAmount": 8,
+            "saturation": 180,
+            "borderColor": "#E2E8F0",
+            "borderStyle": "solid",
+            "borderWidth": 0,
+            "borderRadius": "0px",
+            "gradientType": "linear",
+            "gradientAngle": 90,
+            "backgroundType": "solid",
+            "backgroundColor": "#EEF4FA",
+            "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+            "glassBorderWidth": 1,
+            "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+            "gradientDirection": "to bottom",
+            "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+            "enableGlassmorphism": false,
+            "glassmorphismOpacity": 0.7,
+            "backgroundColorOpacity": 1,
+            "backgroundImageOpacity": 1,
+            "gradientEndColorOpacity": 1,
+            "gradientStartColorOpacity": 1
+          },
+          "visible": true,
+          "category": "container",
+          "children": [
+            {
+              "id": "206b4b09-4784-4e2d-8904-7613d11de0d4",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "标题区",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "57bb0cff-f743-4c1e-900d-93cfa21c8359",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "主标题 副本",
+                  "type": "title",
+                  "props": {
+                    "color": "#0F172A",
+                    "border": "0px solid transparent",
+                    "content": "E1-4F 工位数据报表",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 23.8,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "700",
+                    "lineHeight": 2.2,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "locked": false,
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 686,
+                    "y": 0,
+                    "width": 500,
+                    "height": 64,
+                    "zIndex": 1
+                  }
+                },
+                {
+                  "id": "9fc1d3f5-7d4c-4713-901f-a7c30d381bc7",
+                  "icon": {
+                    "name": "Picture",
+                    "__name": "picture"
+                  },
+                  "name": "图片",
+                  "type": "image",
+                  "props": {
+                    "alt": "图片",
+                    "fit": "cover",
+                    "src": "/system/sys/mediaInfo/preview/2069665596877090817",
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "rgba(255, 255, 255, 0.1)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 16,
+                    "y": 3,
+                    "width": 220,
+                    "height": 58,
+                    "zIndex": 1
+                  }
+                },
+                {
+                  "id": "dc598015-1e46-489e-b1e9-298e0865562d",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "日期时间",
+                  "type": "date_time",
+                  "props": {
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "dateSize": 32,
+                    "timeSize": 48,
+                    "dateColor": "#ffffff",
+                    "timeColor": "#ffffff",
+                    "customStyle": ".time-container {\n  display: none;\n}\n.vertical-line {\n  display: none;\n}\n/* 外层日期容器：水平居中 + 整体向下偏移 */\n.date-weekday-container {\n  width: 100%;\n  text-align: center;\n  transform: translateY(20px); /* 数字越大整体越往下，按需修改数值 */\n}\n.date-wrapper {\n  font-size: 27px;\n  color: #000000;\n}\n.weekday-wrapper {\n  font-size: 28px;\n  color: #ffffff;\n  margin-top:12px;\n}",
+                    "weekdaySize": 24,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "weekdayColor": "rgba(255, 255, 255, 0.8)",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "rgba(0, 0, 0, 0.3)",
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 1692,
+                    "y": 0,
+                    "width": 180,
+                    "height": 64,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 24,
+                "y": 12,
+                "width": 1872,
+                "height": 64,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "93d8abe7-c75c-4250-83fb-2184bae12be5",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "工位总数",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "05eae411-54ce-47f6-9e03-7ceb10d6a371",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "标签",
+                  "type": "title",
+                  "props": {
+                    "color": "#64748B",
+                    "border": "0px solid transparent",
+                    "content": "工位总数",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 12.8,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "500",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 8,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "e9ac0aa9-9cca-4a29-904c-9c42cd6fb087",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "英文",
+                  "type": "title",
+                  "props": {
+                    "color": "#94A3B8",
+                    "border": "0px solid transparent",
+                    "content": "Total Workspaces",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 11,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "normal",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 58,
+                    "width": 612,
+                    "height": 44,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "dde48054-5d92-4230-915a-15ee01006679",
+                  "icon": {
+                    "name": "DataAnalysis",
+                    "__name": "data-analysis"
+                  },
+                  "name": "图表",
+                  "type": "chart",
+                  "props": {
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "supersetId": 406,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "autoRefreshInterval": 60,
+                    "enableGlassmorphism": false,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "chart",
+                  "position": {
+                    "x": 0,
+                    "y": 25,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 24,
+                "y": 92,
+                "width": 612,
+                "height": 112,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "020c2f2c-f178-4d24-bb87-0e847816bb40",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "已使用工位",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "3b001828-6637-49d7-82c2-1243e17b9fa6",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "标签",
+                  "type": "title",
+                  "props": {
+                    "color": "#64748B",
+                    "border": "0px solid transparent",
+                    "content": "已分配工位总数",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 12.8,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "500",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 8,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "35f1a890-28e3-45ac-9ad4-01204ff3c766",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "英文",
+                  "type": "title",
+                  "props": {
+                    "color": "#94A3B8",
+                    "border": "0px solid transparent",
+                    "content": "Used Workspaces",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 11,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "normal",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 58,
+                    "width": 612,
+                    "height": 44,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "3578dbbc-6d1b-4315-ad79-3814257add24",
+                  "icon": {
+                    "name": "DataAnalysis",
+                    "__name": "data-analysis"
+                  },
+                  "name": "图表",
+                  "type": "chart",
+                  "props": {
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "supersetId": 522,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "autoRefreshInterval": 60,
+                    "enableGlassmorphism": false,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "chart",
+                  "position": {
+                    "x": 0,
+                    "y": 25,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 654,
+                "y": 92,
+                "width": 612,
+                "height": 112,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "512f2719-d96c-48c0-92a8-ed93dd180b9f",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "未使用工位",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "1d1e0c6b-9d46-467f-b4ad-b3c06ee2e6f8",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "标签",
+                  "type": "title",
+                  "props": {
+                    "color": "#64748B",
+                    "border": "0px solid transparent",
+                    "content": "未分配工位总数",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 12.8,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "500",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 8,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "d52b094a-60fd-4527-9194-5b0fbc889b48",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "英文",
+                  "type": "title",
+                  "props": {
+                    "color": "#94A3B8",
+                    "border": "0px solid transparent",
+                    "content": "Available Workspaces",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 11,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "normal",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 0,
+                    "y": 58,
+                    "width": 612,
+                    "height": 44,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "aa538630-0424-43c2-b00f-e3645eb1aa51",
+                  "icon": {
+                    "name": "DataAnalysis",
+                    "__name": "data-analysis"
+                  },
+                  "name": "图表",
+                  "type": "chart",
+                  "props": {
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "supersetId": 523,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "autoRefreshInterval": 60,
+                    "enableGlassmorphism": false,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "chart",
+                  "position": {
+                    "x": 0,
+                    "y": 25,
+                    "width": 612,
+                    "height": 34,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 1284,
+                "y": 92,
+                "width": 612,
+                "height": 112,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "2976417e-fed0-46c5-b9da-d31c47c70893",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "工位使用概况",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "ea54fdb5-0a81-492b-a61b-eeaf2295ff5d",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "使用率",
+                  "type": "container",
+                  "props": {
+                    "border": "0px solid transparent",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "a25ff430-fdfd-4caf-9517-55bf0f7be62d",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "标签",
+                      "type": "title",
+                      "props": {
+                        "color": "#64748B",
+                        "border": "0px solid transparent",
+                        "content": "使用率",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 12.8,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "500",
+                        "lineHeight": 1.4,
+                        "saturation": 180,
+                        "borderColor": "#E2E8F0",
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 20,
+                        "y": 14,
+                        "width": 400,
+                        "height": 22,
+                        "zIndex": 3
+                      }
+                    },
+                    {
+                      "id": "33314951-34e3-4641-9f88-e09bb27c8c5f",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "英文",
+                      "type": "title",
+                      "props": {
+                        "color": "#94A3B8",
+                        "border": "0px solid transparent",
+                        "content": "Occupancy Rate (%)",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 11,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "normal",
+                        "lineHeight": 1.4,
+                        "saturation": 180,
+                        "borderColor": "#E2E8F0",
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 20,
+                        "y": 74,
+                        "width": 400,
+                        "height": 18,
+                        "zIndex": 3
+                      }
+                    },
+                    {
+                      "id": "e62c9211-6ed1-4bce-a0b8-58cc6ac8d50c",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "图表",
+                      "type": "chart",
+                      "props": {
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "supersetId": 458,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 20,
+                        "y": 36,
+                        "width": 400,
+                        "height": 40,
+                        "zIndex": 2
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 440,
+                    "height": 98,
+                    "zIndex": 2
+                  }
+                },
+                {
+                  "id": "24f19102-713e-4b2d-af18-39f4f65ba992",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "工位使用情况",
+                  "type": "container",
+                  "props": {
+                    "border": "0px solid transparent",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "c43ea106-adac-4130-9b20-2f48050b8d68",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "面板标题",
+                      "type": "title",
+                      "props": {
+                        "color": "#0F172A",
+                        "border": "0px solid transparent",
+                        "content": "工位使用情况",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 18,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "600",
+                        "lineHeight": 1.4,
+                        "saturation": 180,
+                        "borderColor": "transparent",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 20,
+                        "y": 12,
+                        "width": 400,
+                        "height": 30,
+                        "zIndex": 3
+                      }
+                    },
+                    {
+                      "id": "e5766ced-6b12-4745-8f78-4d0bcba3cc2a",
+                      "icon": {
+                        "name": "Ticket",
+                        "__name": "ticket"
+                      },
+                      "name": "各楼组工位使用情况内容",
+                      "type": "container",
+                      "props": {
+                        "border": "0px solid transparent",
+                        "opacity": 1,
+                        "visible": true,
+                        "blurAmount": 8,
+                        "saturation": 180,
+                        "borderColor": "#E2E8F0",
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 1,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "container",
+                      "children": [
+                        {
+                          "id": "79b107f5-2049-4379-82bb-d4776783b962",
+                          "icon": {
+                            "name": "DataAnalysis",
+                            "__name": "data-analysis"
+                          },
+                          "name": "工位使用饼图",
+                          "type": "chart",
+                          "props": {
+                            "border": "0px solid rgba(255, 255, 255, 0.1)",
+                            "opacity": 1,
+                            "visible": true,
+                            "animation": {
+                              "delay": 0,
+                              "repeat": 0,
+                              "timing": "ease",
+                              "enabled": true,
+                              "duration": 1000,
+                              "hideType": "fadeOut",
+                              "showType": "rotateIn"
+                            },
+                            "blurAmount": 8,
+                            "saturation": 180,
+                            "supersetId": 532,
+                            "borderColor": "rgba(255, 255, 255, 0.1)",
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "borderRadius": "0px",
+                            "gradientType": "linear",
+                            "echartOptions": {
+                              "type": "combined",
+                              "userConfig": "(originalConfig) =>{\nconsole.log('originalConfig', originalConfig);\n  return {\n color: ['#FF5C7A', '#36CD93', '#eec24f', '#736aef', '#6e94f1'],\n    title: {\n      text: '总数',\n      subtext: originalConfig.series[0].data.reduce((sum, d) => sum + d.value, 0),\n      left: '21.5%',\n      top: '50%',\n      textAlign: 'center',\n      textBaseline: 'middle',\n\n      textStyle: {\n        fontSize:20,\n        fontWeight: 'normal',\n        color: '#000',\n        lineHeight:20,\n      },\n      subtextStyle: {\n        fontSize: 20,\n        fontFamily: 'BEBAS',\n        color: '#000',\n      },\n    },\n    series: originalConfig.series.map(v => {\n      return {\n        ...v,\n        radius: ['50%', '80%'],\n        center: ['22%', '50%'],\n       label: {\n      show: false\n    },\nemphasis:{\nlabel:{\nshow:false\n}\n}\n      };\n    }),\ngrid:{\nleft:'40%'\n},\ntooltip: null,\n    legend: {\n     selector: [],\n      orient: 'vertical',\n      right: 20, // 减小right数值，图例向左挪，缩小和圆环的间距\n      top: 'middle',\n      itemWidth: 16,\n      itemHeight:16,\n      itemGap:32,\n      textStyle: {\n        color: '#000',\n        fontSize: 23,\n       padding: [0, 0, 0, 10]\n      },\n      formatter: function (name) {\n        const seriesData = originalConfig.series[0].data;\n        const item = seriesData.find(d => d.name === name);\n        const total = seriesData.reduce((sum, d) => sum + d.value, 0);\n        const percent = ((item.value / total) * 100).toFixed(1);\n\n        return `${name}  ${item.value}个`;\n      },\n    },\n    animation: false,\n  };\n};",
+                              "finalConfig": "{\"type\":\"function\",\"source\":\"(originalConfig) =>{\\nconsole.log('originalConfig', originalConfig);\\n  return {\\n color: ['#FF5C7A', '#36CD93', '#eec24f', '#736aef', '#6e94f1'],\\n    title: {\\n      text: '总数',\\n      subtext: originalConfig.series[0].data.reduce((sum, d) => sum + d.value, 0),\\n      left: '21.5%',\\n      top: '50%',\\n      textAlign: 'center',\\n      textBaseline: 'middle',\\n\\n      textStyle: {\\n        fontSize:20,\\n        fontWeight: 'normal',\\n        color: '#000',\\n        lineHeight:20,\\n      },\\n      subtextStyle: {\\n        fontSize: 20,\\n        fontFamily: 'BEBAS',\\n        color: '#000',\\n      },\\n    },\\n    series: originalConfig.series.map(v => {\\n      return {\\n        ...v,\\n        radius: ['50%', '80%'],\\n        center: ['22%', '50%'],\\n       label: {\\n      show: false\\n    },\\nemphasis:{\\nlabel:{\\nshow:false\\n}\\n}\\n      };\\n    }),\\ngrid:{\\nleft:'40%'\\n},\\ntooltip: null,\\n    legend: {\\n     selector: [],\\n      orient: 'vertical',\\n      right: 20, // 减小right数值，图例向左挪，缩小和圆环的间距\\n      top: 'middle',\\n      itemWidth: 16,\\n      itemHeight:16,\\n      itemGap:32,\\n      textStyle: {\\n        color: '#000',\\n        fontSize: 23,\\n       padding: [0, 0, 0, 10]\\n      },\\n      formatter: function (name) {\\n        const seriesData = originalConfig.series[0].data;\\n        const item = seriesData.find(d => d.name === name);\\n        const total = seriesData.reduce((sum, d) => sum + d.value, 0);\\n        const percent = ((item.value / total) * 100).toFixed(1);\\n\\n        return `${name}  ${item.value}个`;\\n      },\\n    },\\n    animation: false,\\n  };\\n};\"}",
+                              "visualTheme": ""
+                            },
+                            "gradientAngle": 90,
+                            "backgroundType": "solid",
+                            "backgroundColor": "transparent",
+                            "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                            "glassBorderWidth": 1,
+                            "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                            "gradientDirection": "to bottom",
+                            "visualThemeConfig": "",
+                            "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                            "autoRefreshInterval": 60,
+                            "enableGlassmorphism": false,
+                            "glassmorphismOpacity": 0.7,
+                            "backgroundColorOpacity": 0,
+                            "backgroundImageOpacity": 1,
+                            "gradientEndColorOpacity": 1,
+                            "gradientStartColorOpacity": 1
+                          },
+                          "visible": true,
+                          "category": "chart",
+                          "position": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 408,
+                            "height": 150,
+                            "zIndex": 2
+                          }
+                        }
+                      ],
+                      "position": {
+                        "x": 16,
+                        "y": 46,
+                        "width": 408,
+                        "height": 154,
+                        "zIndex": 2
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 0,
+                    "y": 98,
+                    "width": 440,
+                    "height": 208,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 24,
+                "y": 220,
+                "width": 440,
+                "height": 306,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "5dcb51f5-5043-45fd-8513-70cf22203f6b",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "各学域工位使用情况",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "4ba049e0-2ca1-4363-bf11-de7f05a2c6c0",
+                  "icon": {
+                    "name": "Document",
+                    "__name": "document"
+                  },
+                  "name": "面板标题",
+                  "type": "title",
+                  "props": {
+                    "color": "#0F172A",
+                    "border": "0px solid transparent",
+                    "content": "枢纽及学域工位分配情况",
+                    "opacity": 1,
+                    "visible": true,
+                    "fontSize": 18,
+                    "textAlign": "left",
+                    "blurAmount": 8,
+                    "fontFamily": "",
+                    "fontWeight": "600",
+                    "lineHeight": 1.4,
+                    "saturation": 180,
+                    "borderColor": "transparent",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "letterSpacing": 0,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "basic",
+                  "position": {
+                    "x": 16,
+                    "y": 14,
+                    "width": 1384,
+                    "height": 48,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "e5d88cc7-c7bc-4b05-9422-087f12819b27",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "各学域工位使用情况内容",
+                  "type": "container",
+                  "props": {
+                    "border": "0px solid transparent",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "transparent",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 1,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "dbab23e9-a879-4cf4-a17c-4206d8130974",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "学域工位柱状图",
+                      "type": "chart",
+                      "props": {
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "animation": {
+                          "delay": 0,
+                          "repeat": 0,
+                          "timing": "ease",
+                          "enabled": true,
+                          "duration": 1000,
+                          "hideType": "fadeOutLeft",
+                          "showType": "fadeInLeft"
+                        },
+                        "blurAmount": 8,
+                        "saturation": 180,
+                        "supersetId": 501,
+                        "borderColor": "rgba(255, 255, 255, 0.1)",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "events": [
+                        {
+                          "eventType": "click",
+                          "targetIds": [
+                            "616705c5-62e6-4f9d-8d63-05a74dfb77d1"
+                          ],
+                          "actionTypes": [
+                            "show"
+                          ]
+                        }
+                      ],
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 852,
+                        "height": 224,
+                        "zIndex": 2
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 16,
+                    "y": 66,
+                    "width": 872,
+                    "height": 232,
+                    "zIndex": 2
+                  }
+                },
+                {
+                  "id": "4c836606-b632-43c4-b435-3117d81b3603",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "学域详细表",
+                  "type": "container",
+                  "props": {
+                    "style": {
+                      "opacity": 1,
+                      "visibility": "visible"
+                    },
+                    "border": "0px solid rgba(255, 255, 255, 0.1)",
+                    "opacity": 1,
+                    "visible": true,
+                    "borderRadius": "0px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "rgba(0, 0, 0, 0.3)",
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "backgroundColorOpacity": 0,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "events": [
+                    {
+                      "eventType": "click",
+                      "targetIds": [
+                        "82c25f2c-83e4-410e-a204-f564a4f9819f"
+                      ],
+                      "actionTypes": [
+                        "hide"
+                      ]
+                    }
+                  ],
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "483ba6a5-40e8-4d55-89d9-4457a3a2d3d9",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "SYSH",
+                      "type": "chart",
+                      "props": {
+                        "style": {
+                          "opacity": 1,
+                          "visibility": "visible"
+                        },
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "supersetId": 528,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "echartOptions": {
+                          "type": "combined",
+                          "userConfig": "(originalConfig) => {\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\n\n    return {\n        ...originalConfig,\n        legend: {\n            ...originalConfig.legend,\n            textStyle: {\n                color: function (legendName) {\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\n                }\n            }\n        },\n        series: originalConfig.series.map(ser => ({\n            ...ser,\n            itemStyle: {\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\n            }\n        }))\n    };\n};",
+                          "finalConfig": "{\"type\":\"function\",\"source\":\"(originalConfig) => {\\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\\n\\n    return {\\n        ...originalConfig,\\n        legend: {\\n            ...originalConfig.legend,\\n            textStyle: {\\n                color: function (legendName) {\\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\\n                }\\n            }\\n        },\\n        series: originalConfig.series.map(ser => ({\\n            ...ser,\\n            itemStyle: {\\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\\n            }\\n        }))\\n    };\\n};\"}",
+                          "visualTheme": ""
+                        },
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "visualThemeConfig": "",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 70,
+                        "y": 40,
+                        "width": 420,
+                        "height": 226,
+                        "zIndex": 2
+                      }
+                    },
+                    {
+                      "id": "29b22e93-091f-4a12-80d4-119172137726",
+                      "icon": {
+                        "name": "Menu",
+                        "__name": "menu"
+                      },
+                      "name": "下拉选择",
+                      "type": "select",
+                      "props": {
+                        "size": "default",
+                        "color": "#606266",
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "options": [
+                          {
+                            "name": "SYSH",
+                            "value": "option1",
+                            "disabled": false
+                          },
+                          {
+                            "name": "SOCH",
+                            "value": "option2",
+                            "disabled": false
+                          },
+                          {
+                            "name": "INFH",
+                            "value": "option3",
+                            "disabled": false
+                          },
+                          {
+                            "name": "FUNH",
+                            "value": "option4",
+                            "disabled": false
+                          }
+                        ],
+                        "visible": true,
+                        "disabled": false,
+                        "fontSize": 14,
+                        "clearable": true,
+                        "blurAmount": 8,
+                        "filterable": false,
+                        "fontFamily": "",
+                        "fontWeight": "normal",
+                        "saturation": 180,
+                        "borderColor": "rgba(255, 255, 255, 0.1)",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "placeholder": "请选择",
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "initialIndex": 0,
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "events": [
+                        {
+                          "tabValue": "option1",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "483ba6a5-40e8-4d55-89d9-4457a3a2d3d9"
+                          ],
+                          "actionTypes": [
+                            "show"
+                          ]
+                        },
+                        {
+                          "tabValue": "option1",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "9d62b816-070c-44e7-9415-1468307ff7e4",
+                            "d0a0bfb0-71dc-4fbd-881b-40c4f74ca689",
+                            "d96ca7af-a640-405b-8e73-69488141e7d7"
+                          ],
+                          "actionTypes": [
+                            "hide"
+                          ]
+                        },
+                        {
+                          "tabValue": "option2",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "9d62b816-070c-44e7-9415-1468307ff7e4"
+                          ],
+                          "actionTypes": [
+                            "show"
+                          ]
+                        },
+                        {
+                          "tabValue": "option2",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "483ba6a5-40e8-4d55-89d9-4457a3a2d3d9",
+                            "d0a0bfb0-71dc-4fbd-881b-40c4f74ca689",
+                            "d96ca7af-a640-405b-8e73-69488141e7d7"
+                          ],
+                          "actionTypes": [
+                            "hide"
+                          ]
+                        },
+                        {
+                          "tabValue": "option3",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "d0a0bfb0-71dc-4fbd-881b-40c4f74ca689"
+                          ],
+                          "actionTypes": [
+                            "show"
+                          ]
+                        },
+                        {
+                          "tabValue": "option3",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "483ba6a5-40e8-4d55-89d9-4457a3a2d3d9",
+                            "9d62b816-070c-44e7-9415-1468307ff7e4",
+                            "d96ca7af-a640-405b-8e73-69488141e7d7"
+                          ],
+                          "actionTypes": [
+                            "hide"
+                          ]
+                        },
+                        {
+                          "tabValue": "option4",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "d96ca7af-a640-405b-8e73-69488141e7d7"
+                          ],
+                          "actionTypes": [
+                            "show"
+                          ]
+                        },
+                        {
+                          "tabValue": "option4",
+                          "eventType": "selectChange",
+                          "targetIds": [
+                            "483ba6a5-40e8-4d55-89d9-4457a3a2d3d9",
+                            "9d62b816-070c-44e7-9415-1468307ff7e4",
+                            "d0a0bfb0-71dc-4fbd-881b-40c4f74ca689"
+                          ],
+                          "actionTypes": [
+                            "hide"
+                          ]
+                        }
+                      ],
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 180,
+                        "height": 40,
+                        "zIndex": 2
+                      }
+                    },
+                    {
+                      "id": "9d62b816-070c-44e7-9415-1468307ff7e4",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "SOCH",
+                      "type": "chart",
+                      "props": {
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "supersetId": 530,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "echartOptions": {
+                          "type": "combined",
+                          "userConfig": "(originalConfig) => {\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\n\n    return {\n        ...originalConfig,\n        legend: {\n            ...originalConfig.legend,\n            textStyle: {\n                color: function (legendName) {\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\n                }\n            }\n        },\n        series: originalConfig.series.map(ser => ({\n            ...ser,\n            itemStyle: {\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\n            }\n        }))\n    };\n};",
+                          "finalConfig": "{\"type\":\"function\",\"source\":\"(originalConfig) => {\\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\\n\\n    return {\\n        ...originalConfig,\\n        legend: {\\n            ...originalConfig.legend,\\n            textStyle: {\\n                color: function (legendName) {\\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\\n                }\\n            }\\n        },\\n        series: originalConfig.series.map(ser => ({\\n            ...ser,\\n            itemStyle: {\\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\\n            }\\n        }))\\n    };\\n};\"}",
+                          "visualTheme": ""
+                        },
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "visualThemeConfig": "",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 70,
+                        "y": 40,
+                        "width": 420,
+                        "height": 226,
+                        "zIndex": 2
+                      }
+                    },
+                    {
+                      "id": "d0a0bfb0-71dc-4fbd-881b-40c4f74ca689",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "INFH",
+                      "type": "chart",
+                      "props": {
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "supersetId": 531,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "echartOptions": {
+                          "type": "combined",
+                          "userConfig": "(originalConfig) => {\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\n\n    return {\n        ...originalConfig,\n        legend: {\n            ...originalConfig.legend,\n            textStyle: {\n                color: function (legendName) {\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\n                }\n            }\n        },\n        series: originalConfig.series.map(ser => ({\n            ...ser,\n            itemStyle: {\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\n            }\n        }))\n    };\n};",
+                          "finalConfig": "{\"type\":\"function\",\"source\":\"(originalConfig) => {\\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\\n\\n    return {\\n        ...originalConfig,\\n        legend: {\\n            ...originalConfig.legend,\\n            textStyle: {\\n                color: function (legendName) {\\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\\n                }\\n            }\\n        },\\n        series: originalConfig.series.map(ser => ({\\n            ...ser,\\n            itemStyle: {\\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\\n            }\\n        }))\\n    };\\n};\"}",
+                          "visualTheme": ""
+                        },
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "visualThemeConfig": "",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 70,
+                        "y": 40,
+                        "width": 420,
+                        "height": 226,
+                        "zIndex": 2
+                      }
+                    },
+                    {
+                      "id": "d96ca7af-a640-405b-8e73-69488141e7d7",
+                      "icon": {
+                        "name": "DataAnalysis",
+                        "__name": "data-analysis"
+                      },
+                      "name": "FUNH",
+                      "type": "chart",
+                      "props": {
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "supersetId": 529,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "echartOptions": {
+                          "type": "combined",
+                          "userConfig": "(originalConfig) => {\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\n\n    return {\n        ...originalConfig,\n        legend: {\n            ...originalConfig.legend,\n            textStyle: {\n                color: function (legendName) {\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\n                }\n            }\n        },\n        series: originalConfig.series.map(ser => ({\n            ...ser,\n            itemStyle: {\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\n            }\n        }))\n    };\n};",
+                          "finalConfig": "{\"type\":\"function\",\"source\":\"(originalConfig) => {\\n    const COLOR_USED = '#FF5C7A';   // 已使用 → 红色\\n    const COLOR_UNUSED = '#36CD93'; // 未使用 → 绿色\\n\\n    return {\\n        ...originalConfig,\\n        legend: {\\n            ...originalConfig.legend,\\n            textStyle: {\\n                color: function (legendName) {\\n                    return legendName === '已使用' ? COLOR_USED : COLOR_UNUSED;\\n                }\\n            }\\n        },\\n        series: originalConfig.series.map(ser => ({\\n            ...ser,\\n            itemStyle: {\\n                color: ser.name === '已使用' ? COLOR_USED : COLOR_UNUSED\\n            }\\n        }))\\n    };\\n};\"}",
+                          "visualTheme": ""
+                        },
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "visualThemeConfig": "",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "autoRefreshInterval": 60,
+                        "enableGlassmorphism": false,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "chart",
+                      "position": {
+                        "x": 70,
+                        "y": 40,
+                        "width": 420,
+                        "height": 226,
+                        "zIndex": 2
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 900,
+                    "y": 14,
+                    "width": 500,
+                    "height": 278,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 480,
+                "y": 220,
+                "width": 1416,
+                "height": 306,
+                "zIndex": 2
+              }
+            },
+            {
+              "id": "ea1bdb6a-3744-4386-8d2c-75e1383c4a1c",
+              "icon": {
+                "name": "Ticket",
+                "__name": "ticket"
+              },
+              "name": "Floor Plan",
+              "type": "container",
+              "props": {
+                "border": "1px solid #E2E8F0",
+                "opacity": 1,
+                "visible": true,
+                "blurAmount": 8,
+                "saturation": 180,
+                "borderColor": "#E2E8F0",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "borderRadius": "16px",
+                "gradientType": "linear",
+                "gradientAngle": 90,
+                "backgroundType": "solid",
+                "backgroundColor": "#FFFFFF",
+                "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                "glassBorderWidth": 1,
+                "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                "gradientDirection": "to bottom",
+                "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                "enableGlassmorphism": false,
+                "glassmorphismOpacity": 0.7,
+                "backgroundColorOpacity": 1,
+                "backgroundImageOpacity": 1,
+                "gradientEndColorOpacity": 1,
+                "gradientStartColorOpacity": 1
+              },
+              "visible": true,
+              "category": "container",
+              "children": [
+                {
+                  "id": "e8b32c8b-5a4c-48ae-85f3-85ccd4a505dc",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "平面图头部",
+                  "type": "container",
+                  "props": {
+                    "border": "1px solid #E2E8F0",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "16px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "#1E293B",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 1,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "3b9b790e-cfb2-4169-a029-e8f25af588f2",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "平面图标题",
+                      "type": "title",
+                      "props": {
+                        "color": "#FFFFFF",
+                        "border": "0px solid transparent",
+                        "content": "E1-4F 工位平面图",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 15.3,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "700",
+                        "lineHeight": 1.4,
+                        "saturation": 180,
+                        "borderColor": "transparent",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 14.2292,
+                        "y": 6,
+                        "width": 184.9792,
+                        "height": 50,
+                        "zIndex": 3
+                      }
+                    },
+                    {
+                      "id": "481b6327-2432-4707-80b3-04d55f6db92b",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "平面图英文",
+                      "type": "title",
+                      "props": {
+                        "color": "#94A3B8",
+                        "border": "0px solid transparent",
+                        "content": "Workspace Floor Plan",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 10.2,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "normal",
+                        "lineHeight": 1.4,
+                        "saturation": 180,
+                        "borderColor": "#E2E8F0",
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 14.2292,
+                        "y": 28.7556,
+                        "width": 184.9792,
+                        "height": 50,
+                        "zIndex": 3
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1872,
+                    "height": 56,
+                    "zIndex": 3
+                  }
+                },
+                {
+                  "id": "cbb49fef-99f7-41bb-a043-a095a93dfbb1",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "图例 副本",
+                  "type": "container",
+                  "props": {
+                    "border": "1px solid #E2E8F0",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "borderRadius": "10px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "rgba(255,255,255,0.93)",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 1,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "locked": false,
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "dbf2458a-0b93-44a3-b803-9862276d81de",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "已使用",
+                      "type": "title",
+                      "props": {
+                        "color": "#FF5C7A",
+                        "border": "0px solid transparent",
+                        "content": "●  已使用",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 10,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "600",
+                        "lineHeight": 3,
+                        "saturation": 180,
+                        "borderColor": "transparent",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "locked": false,
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 31.5375,
+                        "y": 0,
+                        "width": 64.0312,
+                        "height": 36,
+                        "zIndex": 3
+                      }
+                    },
+                    {
+                      "id": "65cdc440-945f-4f9a-8f18-c6ac16db199a",
+                      "icon": {
+                        "name": "Document",
+                        "__name": "document"
+                      },
+                      "name": "未使用",
+                      "type": "title",
+                      "props": {
+                        "color": "#36CD93",
+                        "border": "0px solid transparent",
+                        "content": "●  未使用",
+                        "opacity": 1,
+                        "visible": true,
+                        "fontSize": 10,
+                        "textAlign": "left",
+                        "blurAmount": 8,
+                        "fontFamily": "",
+                        "fontWeight": "600",
+                        "lineHeight": 3,
+                        "saturation": 180,
+                        "borderColor": "transparent",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "16px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "letterSpacing": 0,
+                        "backgroundType": "solid",
+                        "backgroundColor": "transparent",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "locked": false,
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 111.9688,
+                        "y": 0,
+                        "width": 64.0312,
+                        "height": 36,
+                        "zIndex": 3
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 201,
+                    "y": 10,
+                    "width": 220,
+                    "height": 36,
+                    "zIndex": 4
+                  }
+                },
+                {
+                  "id": "48f85d0e-2451-4451-80d4-58eb69a58358",
+                  "icon": {
+                    "name": "Ticket",
+                    "__name": "ticket"
+                  },
+                  "name": "Map Container 副本",
+                  "type": "container",
+                  "props": {
+                    "border": "1px solid #E2E8F0",
+                    "opacity": 1,
+                    "visible": true,
+                    "blurAmount": 8,
+                    "saturation": 180,
+                    "borderColor": "#E2E8F0",
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "borderRadius": "12px",
+                    "gradientType": "linear",
+                    "gradientAngle": 90,
+                    "backgroundType": "solid",
+                    "backgroundColor": "#FFFFFF",
+                    "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                    "glassBorderWidth": 1,
+                    "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                    "gradientDirection": "to bottom",
+                    "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                    "enableGlassmorphism": false,
+                    "glassmorphismOpacity": 0.7,
+                    "backgroundColorOpacity": 1,
+                    "backgroundImageOpacity": 1,
+                    "gradientEndColorOpacity": 1,
+                    "gradientStartColorOpacity": 1
+                  },
+                  "locked": false,
+                  "visible": true,
+                  "category": "container",
+                  "children": [
+                    {
+                      "id": "074bc08e-390b-4168-a949-337694300b2f",
+                      "icon": {
+                        "name": "Picture",
+                        "__name": "picture"
+                      },
+                      "name": "图片",
+                      "type": "image",
+                      "props": {
+                        "alt": "图片",
+                        "fit": "cover",
+                        "src": "/system/sys/mediaInfo/preview/2069659234814177282",
+                        "border": "0px solid rgba(255, 255, 255, 0.1)",
+                        "opacity": 1,
+                        "visible": true,
+                        "blurAmount": 8,
+                        "saturation": 180,
+                        "borderColor": "rgba(255, 255, 255, 0.1)",
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "borderRadius": "0px",
+                        "gradientType": "linear",
+                        "gradientAngle": 90,
+                        "backgroundType": "solid",
+                        "backgroundColor": "",
+                        "glassBorderColor": "rgba(255, 255, 255, 0.2)",
+                        "glassBorderWidth": 1,
+                        "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+                        "gradientDirection": "to bottom",
+                        "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+                        "enableGlassmorphism": false,
+                        "glassmorphismOpacity": 0.7,
+                        "backgroundColorOpacity": 0,
+                        "backgroundImageOpacity": 1,
+                        "gradientEndColorOpacity": 1,
+                        "gradientStartColorOpacity": 1
+                      },
+                      "locked": false,
+                      "visible": true,
+                      "category": "basic",
+                      "position": {
+                        "x": 0,
+                        "y": 50.729411764705894,
+                        "width": 1873.1764705882351,
+                        "height": 458.94117647058823,
+                        "zIndex": 2
+                      }
+                    }
+                  ],
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1872,
+                    "height": 538,
+                    "zIndex": 2
+                  }
+                }
+              ],
+              "position": {
+                "x": 24,
+                "y": 547,
+                "width": 1872,
+                "height": 516,
+                "zIndex": 2
+              }
+            }
+          ],
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080,
+            "zIndex": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "8ee5a9b1-be2c-4b73-90ba-a082a67fc124",
+      "name": "专题2",
+      "canvas": {
+        "id": "054fb9ac-cff7-4d53-82bd-7de8078a22a0",
+        "name": "默认画布",
+        "scale": 1,
+        "width": 1920,
+        "height": 1080,
+        "backgroundColor": "#0d2a42"
+      },
+      "components": [
+        {
+          "id": "b5b4441a-dc37-4947-9258-6df14a59a2f8",
+          "icon": {
+            "name": "Menu",
+            "__name": "menu"
+          },
+          "name": "Tabs切换",
+          "type": "tabs",
+          "props": {
+            "loop": true,
+            "tabs": [
+              {
+                "name": "标签1",
+                "value": "tab1"
+              },
+              {
+                "name": "标签2",
+                "value": "tab2"
+              },
+              {
+                "name": "标签3",
+                "value": "tab3"
+              }
+            ],
+            "color": "#ffffff",
+            "border": "0px solid rgba(255, 255, 255, 0.1)",
+            "opacity": 1,
+            "visible": true,
+            "autoplay": false,
+            "fontSize": 14,
+            "interval": 3000,
+            "textAlign": "center",
+            "fontFamily": "",
+            "fontWeight": "normal",
+            "lineHeight": 1.5,
+            "activeColor": "#1890ff",
+            "borderRadius": "0px",
+            "gradientType": "linear",
+            "initialIndex": 0,
+            "gradientAngle": 90,
+            "letterSpacing": 0,
+            "backgroundType": "solid",
+            "backgroundColor": "transparent",
+            "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+            "activeBorderColor": "#1890ff",
+            "gradientDirection": "to bottom",
+            "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+            "enableGlassmorphism": false,
+            "activeBackgroundColor": "rgba(24, 144, 255, 0.1)",
+            "backgroundColorOpacity": 0,
+            "backgroundImageOpacity": 1,
+            "gradientEndColorOpacity": 1,
+            "gradientStartColorOpacity": 1
+          },
+          "visible": true,
+          "category": "basic",
+          "position": {
+            "x": 559.515625,
+            "y": 316.09375,
+            "width": 320,
+            "height": 60,
+            "zIndex": 2
+          }
+        },
+        {
+          "id": "4fff33c0-2f40-4e53-86dc-54300be53403",
+          "icon": {
+            "name": "Menu",
+            "__name": "menu"
+          },
+          "name": "下拉选择",
+          "type": "select",
+          "props": {
+            "size": "default",
+            "color": "#606266",
+            "border": "0px solid rgba(255, 255, 255, 0.1)",
+            "opacity": 1,
+            "options": [
+              {
+                "name": "选项1",
+                "value": "option1",
+                "disabled": false
+              },
+              {
+                "name": "选项2",
+                "value": "option2",
+                "disabled": false
+              },
+              {
+                "name": "选项3",
+                "value": "option3",
+                "disabled": false
+              }
+            ],
+            "visible": true,
+            "disabled": false,
+            "fontSize": 14,
+            "clearable": true,
+            "filterable": false,
+            "fontFamily": "",
+            "fontWeight": "normal",
+            "placeholder": "请选择",
+            "borderRadius": "0px",
+            "gradientType": "linear",
+            "initialIndex": 0,
+            "gradientAngle": 90,
+            "backgroundType": "solid",
+            "backgroundColor": "transparent",
+            "gradientEndColor": "rgba(0, 0, 0, 0.1)",
+            "gradientDirection": "to bottom",
+            "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+            "enableGlassmorphism": false,
+            "backgroundColorOpacity": 0,
+            "backgroundImageOpacity": 1,
+            "gradientEndColorOpacity": 1,
+            "gradientStartColorOpacity": 1
+          },
+          "visible": true,
+          "category": "basic",
+          "position": {
+            "x": 658.515625,
+            "y": 471.09375,
+            "width": 200,
+            "height": 40,
+            "zIndex": 2
+          }
+        }
+      ]
+    }
+  ],
+  "name": "E1-4F-Seats-Status",
+  "id": "new",
+  "globalComponents": []
+}
