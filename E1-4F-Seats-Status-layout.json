@@ -33,14 +33,14 @@
             "borderWidth": 0,
             "borderRadius": "0px",
             "gradientType": "linear",
-            "gradientAngle": 90,
-            "backgroundType": "solid",
+            "gradientAngle": 135,
+            "backgroundType": "gradient",
             "backgroundColor": "#EEF4FA",
             "glassBorderColor": "rgba(255, 255, 255, 0.2)",
             "glassBorderWidth": 1,
-            "gradientEndColor": "rgba(0, 0, 0, 0.1)",
-            "gradientDirection": "to bottom",
-            "gradientStartColor": "rgba(0, 0, 0, 0.5)",
+            "gradientEndColor": "#DEE8F4",
+            "gradientDirection": "to bottom right",
+            "gradientStartColor": "#F1F6FC",
             "enableGlassmorphism": false,
             "glassmorphismOpacity": 0.7,
             "backgroundColorOpacity": 1,
@@ -60,12 +60,12 @@
               "name": "标题区",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -107,7 +107,7 @@
                     "blurAmount": 8,
                     "fontFamily": "",
                     "fontWeight": "700",
-                    "lineHeight": 2.2,
+                    "lineHeight": 1.4,
                     "saturation": 180,
                     "borderColor": "transparent",
                     "borderStyle": "solid",
@@ -115,7 +115,7 @@
                     "borderRadius": "16px",
                     "gradientType": "linear",
                     "gradientAngle": 90,
-                    "letterSpacing": 0,
+                    "letterSpacing": 1,
                     "backgroundType": "solid",
                     "backgroundColor": "transparent",
                     "glassBorderColor": "rgba(255, 255, 255, 0.2)",
@@ -249,12 +249,12 @@
               "name": "工位总数",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -323,9 +323,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 9,
+                    "y": 16,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 22,
                     "zIndex": 3
                   }
                 },
@@ -375,9 +375,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 62,
+                    "y": 92,
                     "width": 613,
-                    "height": 50,
+                    "height": 18,
                     "zIndex": 3
                   }
                 },
@@ -413,9 +413,9 @@
                   "category": "chart",
                   "position": {
                     "x": 0,
-                    "y": 25.6,
+                    "y": 40,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 48,
                     "zIndex": 2
                   }
                 }
@@ -437,12 +437,12 @@
               "name": "已使用工位",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -511,9 +511,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 9,
+                    "y": 16,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 22,
                     "zIndex": 3
                   }
                 },
@@ -563,9 +563,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 62,
+                    "y": 92,
                     "width": 613,
-                    "height": 50,
+                    "height": 18,
                     "zIndex": 3
                   }
                 },
@@ -601,9 +601,9 @@
                   "category": "chart",
                   "position": {
                     "x": 0,
-                    "y": 25.6,
+                    "y": 40,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 48,
                     "zIndex": 2
                   }
                 }
@@ -625,12 +625,12 @@
               "name": "未使用工位",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -699,9 +699,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 9,
+                    "y": 16,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 22,
                     "zIndex": 3
                   }
                 },
@@ -751,9 +751,9 @@
                   "category": "basic",
                   "position": {
                     "x": 0,
-                    "y": 62,
+                    "y": 92,
                     "width": 613,
-                    "height": 50,
+                    "height": 18,
                     "zIndex": 3
                   }
                 },
@@ -789,9 +789,9 @@
                   "category": "chart",
                   "position": {
                     "x": 0,
-                    "y": 26,
+                    "y": 40,
                     "width": 613,
-                    "height": 35.5556,
+                    "height": 48,
                     "zIndex": 2
                   }
                 }
@@ -813,12 +813,12 @@
               "name": "工位使用概况",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -1084,7 +1084,7 @@
                         "textAlign": "left",
                         "blurAmount": 8,
                         "fontFamily": "",
-                        "fontWeight": "600",
+                        "fontWeight": "700",
                         "lineHeight": 1.4,
                         "saturation": 180,
                         "borderColor": "transparent",
@@ -1093,7 +1093,7 @@
                         "borderRadius": "16px",
                         "gradientType": "linear",
                         "gradientAngle": 90,
-                        "letterSpacing": 0,
+                        "letterSpacing": 0.5,
                         "backgroundType": "solid",
                         "backgroundColor": "transparent",
                         "glassBorderColor": "rgba(255, 255, 255, 0.2)",
@@ -1253,12 +1253,12 @@
               "name": "各学域工位使用情况",
               "type": "container",
               "props": {
-                "border": "1px solid #E2E8F0",
+                "border": "1px solid #E6EDF6",
                 "opacity": 1,
                 "visible": true,
                 "blurAmount": 8,
                 "saturation": 180,
-                "borderColor": "#E2E8F0",
+                "borderColor": "#E6EDF6",
                 "borderStyle": "solid",
                 "borderWidth": 1,
                 "borderRadius": "16px",
@@ -1299,7 +1299,7 @@
                     "textAlign": "left",
                     "blurAmount": 8,
                     "fontFamily": "",
-                    "fontWeight": "600",
+                    "fontWeight": "700",
                     "lineHeight": 1.4,
                     "saturation": 180,
                     "borderColor": "transparent",
@@ -1308,7 +1308,7 @@
                     "borderRadius": "16px",
                     "gradientType": "linear",
                     "gradientAngle": 90,
-                    "letterSpacing": 0,
+                    "letterSpacing": 0.5,
                     "backgroundType": "solid",
                     "backgroundColor": "transparent",
                     "glassBorderColor": "rgba(255, 255, 255, 0.2)",
